@@ -64,13 +64,3 @@ Halaman ringkasan pesanan yang menampilkan detail item, subtotal, diskon item, d
 ## Bagian C – Bonus
 
 Fitur diskon total transaksi 10% jika subtotal > Rp 100.000 telah diimplementasikan di OrderCubit dan ditampilkan di OrderSummaryPage.
-
-## Cara Menjalankan
-
-1. Pastikan Flutter SDK terinstall.
-2. Jalankan `flutter pub get` untuk install dependencies.
-3. Jalankan `flutter run` untuk menjalankan aplikasi.
-
-## Dependencies
-
-- flutter_bloc: Untuk state management dengan Cubit.
